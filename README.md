@@ -55,6 +55,4 @@
 
 [![Project Ozone 2: Reloaded - русский перевод · кадр 11](./11-09-sa-end.png)](./11-09-sa-end.png)
 
-[![Project Ozone 2: Reloaded - русский перевод · кадр 12](./12-11-nei.png)](./12-11-nei.png)
-
 [![Project Ozone 2: Reloaded - русский перевод · кадр 13](./13-12-dr.png)](./13-12-dr.png)
